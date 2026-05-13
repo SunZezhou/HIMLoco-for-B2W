@@ -1,5 +1,5 @@
 paths:
-  scene_xml: "/home/track/桌面/HIMLoco_Go2W/resources/robots/go2w/mjcf/scene.xml"
+  scene_xml: "/home/szz/Documents/HIMLoco-for-Go2W/resources/robots/go2w/mjcf/scene.xml"
   policy_path: "/home/track/桌面/HIMLoco_Go2W/logs/GO2W/exported/policies/policy_best.pt"
 
 joint_names:
